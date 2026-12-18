@@ -2,7 +2,6 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=La%20Seunghyun&fontSize=50&fontColor=ffffff&desc=AX%20%C2%B7%20Service%20Planning%20PM%20%2F%20AI%20Agent%20Builder&descSize=16&descAlignY=80" alt="La Seunghyun — AX · Service Planning PM / AI Agent Builder" />
 
-[![Threads](https://img.shields.io/badge/Threads-@gelin__7778-000000?style=flat-square&logo=threads&logoColor=white)](https://www.threads.com/@gelin_7778)
 [![GitHub](https://img.shields.io/badge/GitHub-LaSeunghyun-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/LaSeunghyun)
 
 </div>
@@ -53,7 +52,6 @@ AI 산출물의 속도가 빨라질수록 병목은 검토로 옮겨갑니다. �
 
 ## 채널 · Channels
 
-- **Threads** — [@gelin_7778](https://www.threads.com/@gelin_7778): AI와 일하는 방식, 기획자로 부딪히는 문제, 가끔은 연예계 이야기
 - **GitHub** — [LaSeunghyun](https://github.com/LaSeunghyun)
 
 ---
