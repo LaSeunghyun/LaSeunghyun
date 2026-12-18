@@ -37,13 +37,10 @@ AI 산출물의 속도가 빨라질수록 병목은 검토로 옮겨갑니다. �
 |---|---|---|
 | **claude-checkup** | Claude Code에 쌓인 설정(CLAUDE.md·메모리·스킬·에이전트·훅·플러그인)을 AI 없이 PC 안에서 점검하고, 미리 보기·백업·되돌리기로 고쳐 주는 로컬 앱<br>*Audit and fix your Claude Code setup — offline, with previews and undo* | [GitHub](https://github.com/LaSeunghyun/claude-checkup) · [v0.2.0](https://github.com/LaSeunghyun/claude-checkup/releases/latest) |
 | **prompt-ci** | LLM 프롬프트를 코드처럼 테스트하는 CLI — `.prompt.yaml`에 단언을 적고 CI에서 회귀를 잡으며, 모든 결과를 SQLite에 남긴다<br>*Test your LLM prompts like code — inline assertions and CI regression checks* | [GitHub](https://github.com/LaSeunghyun/prompt-ci) · [소개 페이지](https://laseunghyun.github.io/prompt-ci/) |
-| **local-first** | 오프라인에서도 동작하고 자동으로 동기화되는 데이터 엔진 — HLC + LWW-CRDT + WebSocket + React hooks<br>*Offline-first data engine with automatic sync* | [GitHub](https://github.com/LaSeunghyun/local-first) |
 
 <details>
 <summary>다른 공개 프로젝트 · More projects</summary>
 
-- **krxdata** — 국내 주식 저평가 스코어링 파이프라인. 공공·증권 데이터를 모아 섹터 대비 저평가 점수를 매일 갱신 ([GitHub](https://github.com/LaSeunghyun/krxdata))
-- **krx-stock-demo** — 금융위원회 주식시세 공공데이터 활용 데모 ([GitHub](https://github.com/LaSeunghyun/krx-stock-demo))
 - **muri-busan** — 이동약자 맞춤 부산 관광 코스 추천 서비스 ([GitHub](https://github.com/LaSeunghyun/muri-busan))
 
 </details>
