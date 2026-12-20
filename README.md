@@ -37,6 +37,7 @@ AI 산출물의 속도가 빨라질수록 병목은 검토로 옮겨갑니다. �
 |---|---|---|
 | **claude-checkup** | Claude Code에 쌓인 설정(CLAUDE.md·메모리·스킬·에이전트·훅·플러그인)을 AI 없이 PC 안에서 점검하고, 미리 보기·백업·되돌리기로 고쳐 주는 로컬 앱<br>*Audit and fix your Claude Code setup — offline, with previews and undo* | [GitHub](https://github.com/LaSeunghyun/claude-checkup) · [v0.2.0](https://github.com/LaSeunghyun/claude-checkup/releases/latest) |
 | **prompt-ci** | LLM 프롬프트를 코드처럼 테스트하는 CLI — `.prompt.yaml`에 단언을 적고 CI에서 회귀를 잡으며, 모든 결과를 SQLite에 남긴다<br>*Test your LLM prompts like code — inline assertions and CI regression checks* | [GitHub](https://github.com/LaSeunghyun/prompt-ci) · [소개 페이지](https://laseunghyun.github.io/prompt-ci/) |
+| **agent-sec-check** | Claude Code·Codex·MCP 로컬 설정과 하드코딩된 시크릿(원문 마스킹), 로컬 개발 서버 노출(`0.0.0.0` 등)까지 한 번에 점검하는 오프라인·읽기 전용 CLI — TypeScript, Node 22+, 탐지 룰 30종, 의존성 0<br>*Offline, read-only security scanner for AI coding agent configs, hardcoded secrets, and exposed dev servers* | [GitHub](https://github.com/LaSeunghyun/agent-sec-check) |
 
 <details>
 <summary>다른 공개 프로젝트 · More projects</summary>
